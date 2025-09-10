@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@keyframes scroll-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+
+  /* move by own width */
+}
+
+@keyframes scroll-left-2 {
+  0% {
+    transform: translate3d(100%, 0, 0);
+  }
+
+  /* start just offscreen to the right */
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@layer utilities {
+  .marquee-track {
+    animation: scroll-left var(--marquee-duration) linear infinite;
+    will-change: transform;
+  }
+
+  .marquee-track2 {
+    animation: scroll-left-2 var(--marquee-duration) linear infinite;
+    will-change: transform;
+  }
+
+  /* Soft fade on both sides */
+  .mask-fade-x {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+
+  /* Optional pause on hover */
+  .pause-on-hover:hover {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .marquee-track,
+  .marquee-track2 {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+:root {
+  --marquee-duration: 28s;
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  background-image: url('/gradient.jpg');
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
