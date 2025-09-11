@@ -38,7 +38,7 @@ function page() {
           </span>
         </h1>
       </section>
-      <div className="p-12">
+      <div className="">
         <InfoCard
           image="/revision-history.jpg"
           imageAlt="Product"
@@ -61,22 +61,26 @@ function page() {
         />
       </div>
 
+      <section className="mx-auto max-w-7xl px-6">
+        <h1 className='text-4xl font-bold leading-tight sm:text-3xl'>Automate everything</h1>
+      </section>
+
       <ThreeColumnCards
         features={[
           {
             background: "/add-pattern.svg",
             icon: "/ani-3.gif",
             iconAlt: "Speed",
-            title: "Create interactive API docs",
-            description: "Add API definition files to instantly generate docs for your users. And because our OpenAPI blocks are interactive, your customers can run API endpoint tests without even leaving the page.",
+            title: "Create interactive API \n docs",
+            description: "Add API definition files to instantly \n generate docs for your users. And \n because our OpenAPI blocks are \n interactive, your customers can run \n API endpoint tests without even leaving the \n page.",
             buttonText: "Find out More",
           },
           {
             background: "/add-pattern.svg",
             icon: "/ani-4.gif",
             iconAlt: "Security",
-            title: "Build your own integrations",
-            description: "Want to add extra functionality to your docs? No problem — you can build your own integrations using our developer platform.",
+            title: "Build your own \n integrations",
+            description: "Want to add extra functionality to your \n docs? No problem — you can build your \n own integrations using our developer \n platform.",
             buttonText: "Read the docs",
           },
           {
@@ -84,7 +88,7 @@ function page() {
             icon: "/ani-5.gif",
             iconAlt: "Cloud",
             title: "Find and fix broken links",
-            description: "Forget broken links littering your pages. When you rename a page, GitBook automatically creates a redirect. And our broken link detector will tell you if your docs are linking to a docs page that no longer exists.",
+            description: "Forget broken links littering your pages.\n When you rename a page, GitBook \n automatically creates a redirect. And our \n broken link detector will tell you if your \n docs are linking to a docs page that no \n longer exists.",
             buttonText: "Explore Docs",
           },
         ]}

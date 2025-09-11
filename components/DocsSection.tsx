@@ -9,7 +9,7 @@ export default function DocsSection() {
                 logoAlt="BoxLang Logo"
                 description="BoxLang is a modern dynamic JVM language that can be deployed on multiple runtimes: operating system (Windows/Mac/*nix/Embedded), web server, lambda, iOS, android, web assembly, and more."
                 buttonText="View the docs"
-                preview="/Boxlang-img.png"
+                preview="/NordVPN-img.png"
                 previewAlt="BoxLang Docs"
             />
 

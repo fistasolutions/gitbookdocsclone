@@ -200,7 +200,7 @@ const Footer = () => {
                 </div>
 
                 {/* Bottom Section */}
-                <div className="border-t border-gray-200 py-8">
+                <div className=" border-gray-200 py-5">
                     {/* Compliance Images */}
                     <div className="flex justify-center space-x-6 mb-6">
                         <img src="/iso.png" alt="ISO" className="w-16 h-16" />

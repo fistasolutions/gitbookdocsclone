@@ -23,7 +23,7 @@ export default function InfoCard({
     features,
 }: CardProps) {
     return (
-        <div className="mx-auto max-w-7xl rounded-2xl bg-white/3 backdrop-blur-md shadow-lg ring-1 ring-white/10 overflow-hidden p-8 mb-12">
+        <div className="mx-auto max-w-7xl overflow-hidden p-8 mb-12">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 {/* Left Column */}
                 <div className="flex flex-col items-start space-y-6">

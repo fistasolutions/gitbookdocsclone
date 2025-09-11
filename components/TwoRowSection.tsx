@@ -37,7 +37,7 @@ export default function TwoRowSection() {
                 ].map((card, i) => (
                     <div
                         key={i}
-                        className="rounded-xl border border-slate-200/60 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-[#123a42]"
+                        className="rounded-xl backdrop-blur-md:[20px] bg-white/5 p-6 shadow-sm"
                     >
                         <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
                             {card.title}

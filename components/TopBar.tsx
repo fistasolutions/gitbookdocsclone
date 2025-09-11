@@ -16,7 +16,7 @@ export default function TopBar({
     return (
         <div
             className={[
-                "w-full text-white",
+                "w-full text-white sticky top-0 z-40",
                 className,
             ].join(" ")}
             style={{

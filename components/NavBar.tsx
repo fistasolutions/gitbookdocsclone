@@ -85,26 +85,26 @@ export default function Navbar() {
     const [open, setOpen] = useState(false);
 
     return (
-        <header className="sticky top-0 z-40">
-            <div className="">
+        <header className="sticky top-8 z-50">
+            <div>
                 <div className="mx-auto max-w-7xl px-4">
                     <div className="flex h-16 items-center justify-between">
                         {/* Brand */}
                         <Link href="/" className="flex items-center gap-2">
-                            <Image
+                            {/* <Image
                                 src="/Gitbook.png"
                                 alt="GitBook Logo"
                                 width={32}
                                 height={32}
                                 className="h-8 w-auto"
-                            />
+                            /> */}
                             {/* <span className="text-[15px] font-semibold tracking-wide">
                                 GITBOOK
                             </span> */}
-                            {/* <div className="flex items-center space-x-2">
-                                <img src="/gitbook-icon.webp" alt="GitBook Logo" className="w-8 h-8" />
-                                <span className="text-black font-bold text-xl">GITBOOK</span>
-                            </div> */}
+                            <div className="flex items-center space-x-2">
+                                <img src="/giticon.png" alt="GitBook Logo" className="w-10 h-10" />
+                                <span className="text-white font-medium text-xl">GITBOOK</span>
+                            </div>
                         </Link>
 
                         {/* Desktop nav */}
@@ -145,7 +145,7 @@ export default function Navbar() {
 
                             <Link
                                 href="#"
-                                className="inline-flex items-center gap-2 rounded-md bg-white px-3 py-2 text-[15px] text-black"
+                                className="inline-flex items-center gap-2 rounded-md bg-[#d7d6de] px-3 py-2 text-[15px] text-black"
                             >
                                 {/* Cursor/screen icon */}
                                 <Image
